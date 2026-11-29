@@ -89,7 +89,7 @@ Publish each ticket with `kind:ticket` alongside its triage label. Create the ki
 
 <issue-template>
 
-## Parent
+## Parent (optional)
 
 The parent issue's title followed by its reference on the tracker.
 
