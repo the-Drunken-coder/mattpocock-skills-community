@@ -3,8 +3,8 @@
 This package is an unofficial Codex adaptation of [Matt Pocock's skills repository](https://github.com/mattpocock/skills).
 
 - Upstream ref: `main`
-- Upstream commit used for this build: `9d775f407fb793553675fbe2c12749c89263825d`
-- Included content: 35 promoted and in-progress upstream skills plus 9 community skills
+- Upstream commit used for this build: `4bf7591fb2a5645c31b01f8035037f02d2631acb`
+- Included content: 36 promoted and in-progress upstream skills plus 9 community skills
 - Excluded content: upstream's `misc/` and `deprecated/` buckets
 - Codex skill namespace: every included skill is prefixed with `matt-`
 - Codex adaptation: Claude-only `disable-model-invocation: true` metadata is normalized to `false`
