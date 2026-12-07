@@ -3,7 +3,7 @@
 This package is an unofficial Codex adaptation of [Matt Pocock's skills repository](https://github.com/mattpocock/skills).
 
 - Upstream ref: `main`
-- Upstream commit used for this build: `3e16bfae7f8810fc16e49adce5e7fe0773c79762`
+- Upstream commit used for this build: `3744ea927a04433bce380acf70dcb4e7aa18c217`
 - Included content: 36 promoted and in-progress upstream skills plus 9 community skills
 - Excluded content: upstream's `misc/` and `deprecated/` buckets
 - Codex skill namespace: every included skill is prefixed with `matt-`
